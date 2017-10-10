@@ -1,3 +1,8 @@
-Welcome to the Jons_wiki wiki!
+# Welcome To My Wiki
 
-Argument Error notes
+## Software Engineering
+### Ruby
+[Exceptions & Error Handling](https://github.com/jbkimble/Jons_wiki/wiki/Exception-Errors-in-Ruby)
+
+### Java
+
