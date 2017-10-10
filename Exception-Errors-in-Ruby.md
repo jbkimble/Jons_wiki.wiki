@@ -1,3 +1,5 @@
+## Definitions
+________________________________________________________________
 **Exception**: Ruby's way of dealing with unexpected events
 (i.e. SyntaxError, NoMethodError, ZeroDivisionError)
 
@@ -6,6 +8,9 @@ error intelligently rather than having the program crash
 
 **Exception objects**: normal Ruby object that holds the data
 about "what happened" for the exception you just rescued
+
+## Examples
+________________________________________________________________
 
 ``` ruby
 def exception_example
@@ -61,11 +66,21 @@ rescue ArgumentError => e
 end
 ```
 
+```ruby
+def catch_all_relevant_excetions
+  # or other error besides divide by 0
+  1/0
+  # DONT RESCUE ALL ERRORS, if you want to catch all errors that
+  # are relevant from a users perspective us the StandardError class
+  rescue StandardError => e
+  print "Great job rescuing: " + e.message
+end
+```
+
 
 
 # Quiz
- * Why do argument errors exist?
  * What is an argument error?
+ * Why do argument errors exist?
  * When should I use one?
- * Why?
  * What is the standard error class I should use in my rescue object assignment? (the one that will capture all relevant areas for my uses)
