@@ -1,5 +1,4 @@
 ## Definitions
----------------------------------------------------------------------
 **Exception**: Ruby's way of dealing with unexpected events
 (i.e. SyntaxError, NoMethodError, ZeroDivisionError)
 
@@ -10,7 +9,6 @@ error intelligently rather than having the program crash
 about "what happened" for the exception you just rescued
 
 ## Examples
----------------------------------------------------------------------
 ``` ruby
 def exception_example
 begin
