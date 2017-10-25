@@ -1,7 +1,11 @@
 # Welcome To My Wiki
 
 ## Mentors 
-###[Masayoshi Son](https://github.com/jbkimble/Jons_wiki/wiki/Masayoshi-Son)
+[Masayoshi Son](https://github.com/jbkimble/Jons_wiki/wiki/Masayoshi-Son)
+
+## Leverage
+[Questions](https://github.com/jbkimble/Jons_wiki/wiki/Questions)
+
 
 ## Software Engineering
 ### Ruby
