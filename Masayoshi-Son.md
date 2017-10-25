@@ -2,6 +2,7 @@
 - What is my dream?
 - Build passion and love for dream
 - Who are my heros I should study?  What would they do if they were me? What would he be thinking if he were me? and so on.
+- List organizations core beleifs, throughs, theories
 
 # Notables
 - His vision: "Bringing the information revolution to mankind, that is what is most important, that is what I am trying to do.   Then I don't have to do anything else."
@@ -28,6 +29,12 @@
 - On Mentors: "I am still small, I have lots of heroes in my mind, it is good to have your own hero.  Have a passion for learning about your hero and make yourself become like that role model is very very good.  For me my biggest hero is Den Fujita, dreaming about your hero is quite helpful.  There are two kinds of mentors: Physical - to guide and support you and help you physically day to day. And Spiritual - that you study about him or her and you learn virtually from reading about them and seeing aboutthem and you virtually ask 'What would he be thinking if he were me? and so on.  Spiritual mentor is almost more important because you can have any mentor and they wont let you down.
 - "Love your self a ton and also want to help others"
 - Silicon Valley is the spirit of challenge and entrepreneurship
+- "Entrepreneurship is not something you can understand by reading and studying, only through challenge and expereince yourself can you learn.  I can't express it in words.  I don't beleive in any consultant who hasn't started his or her own business."
+- "Decide, truely decide to beocme a great entreprenuer."
+- "In late 50's: "Last year I felt I was 10 maybe 20% up my mountain.  This year I feel it is 3%, the mountain became bigger for me, big challenge, big challenge, I'm still small compared to the dream I have, lots of way to climb up.  The day after the last iPhone came out and the ay before he died Steve Jobs was urgently calling Tim Cook to talk about the NEXT iPhone, that is the kind of spirit a true entrepreneur has.  Passion and love for the dream and your own company is very important."
+- "Passion and dream for your own life.  Life is only one time."
+- Where is the next place that is going to grow?  NOT the last place.
+
   
 Second-Tier-Notables
 - Travel for stimulus and change of circumstances that really opens ones mind
