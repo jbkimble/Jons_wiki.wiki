@@ -8,8 +8,12 @@ Know what you want, take action, know if it is working, and keep changing until 
 - If you want to motivate a human-being you have to find out what already motivates them, if you want to influence them you have to find out what already influences them, what they already link pain and pleasure to.
 
 - Link massive pleasure to having money, and massive pain to not
+- Use pain and pleasure instead of having pain and pleasure use you
 
 - What are you doing when you are at your very best, when you are the best in the world, what are you doing with your body, what are you doing differently in the way you make decisions, how are you evaluating things?
 - Most importantly link massive pleasure to what you want to excel at and use the right principles (don't get all pumped up with pleasure then do the wrong thing :-d)
 - Avoid learned helplessness like the plague
 LEVERAGE ALL OF THIS TOWARDS YOUR ABILITY TO LEARN (MASSIVE PLEASURE AND PRINCIPLES TO LEARNING RAPIDLY), the only stuff we pay attention to is stuff that moves us emotionally, that inspires us, makes us FEEL, that is what we remember and use.
+
+ Mental Focus
+- At any moment our reality is what we focus on
