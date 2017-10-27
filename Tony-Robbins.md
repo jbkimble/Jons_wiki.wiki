@@ -1,0 +1,1 @@
+-  HUMANITIES TWO *DRIVING* FORCES FOR EVERYTHING WE DO IN LIFE: 1. Need to Avoid Pain 2. Desire to Gain Pleasure
