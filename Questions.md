@@ -1,3 +1,4 @@
 - What else are you interested in that I don't know about?
 - I'm not sure I fully understand, could you explain more?  How exactly? Could you give me an example?
 - If I'm understanding this correctly then  ___(repeat it back to them)___
+- What is/was Joe Polishes approach to meet people and build lasting relationships?
