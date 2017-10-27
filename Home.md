@@ -2,6 +2,7 @@
 
 ## Mentors 
 [Dan Sullivan](https://github.com/jbkimble/Jons_wiki/wiki/Dan-Sullivan)
+
 [Masayoshi Son](https://github.com/jbkimble/Jons_wiki/wiki/Masayoshi-Son)
 
 ## Leverage
