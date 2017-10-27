@@ -14,6 +14,7 @@ Mindset Gateway: A general purpose thinking process that will take you through a
 - "Tell the truth about your commitments"
 - "Always think in terms of teamwork ... if I do this then the team gets triggered"
 - Super Power: "Achieve excellent results with what seems like little effort."
+- What I am doing today is what I was put here to do.
 
 ## Questions
 - Everynight:  What is the most important thing I should be doing tomorrow?
