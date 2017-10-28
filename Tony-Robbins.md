@@ -15,5 +15,10 @@ Know what you want, take action, know if it is working, and keep changing until 
 - Avoid learned helplessness like the plague
 LEVERAGE ALL OF THIS TOWARDS YOUR ABILITY TO LEARN (MASSIVE PLEASURE AND PRINCIPLES TO LEARNING RAPIDLY), the only stuff we pay attention to is stuff that moves us emotionally, that inspires us, makes us FEEL, that is what we remember and use.
 
+Control Your Mental Focus
+Focus on how not doing something (action) is going to be more painful than just taking control and going for it
+Focus on the pain you would get by eating, or the pleasure you would get by not eating the chocolate.  Don't just think intellectually.  Focus on the feelings
+Focus on: What will be the pain I have if I don't do this?  What will be the ultimate price if I don't follow through?   What will it cost me emotionally, spiritually, physcially, financially, in my life? What will I lose?  What will happen to the juice and passion of my life if I don't follow through? If I don't do this then _. If I do do this then.
+
  Mental Focus
 - At any moment our reality is what we focus on
