@@ -5,7 +5,7 @@
 
 [Masayoshi Son](https://github.com/jbkimble/Jons_wiki/wiki/Masayoshi-Son)
 
-[Peter Diamandis] (https://github.com/jbkimble/Jons_wiki/wiki/Peter-Diamandis)
+[Peter Diamandis](https://github.com/jbkimble/Jons_wiki/wiki/Peter-Diamandis)
 
 [Tony Robbins](https://github.com/jbkimble/Jons_wiki/wiki/Tony-Robbins)
 
