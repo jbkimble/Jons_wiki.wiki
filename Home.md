@@ -5,6 +5,8 @@
 
 [Masayoshi Son](https://github.com/jbkimble/Jons_wiki/wiki/Masayoshi-Son)
 
+[Peter Diamandis]
+
 [Tony Robbins](https://github.com/jbkimble/Jons_wiki/wiki/Tony-Robbins)
 
 ## Leverage
