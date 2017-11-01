@@ -21,10 +21,10 @@ Yearly moonshot planning: Do in January
 
 ## Mindest
 - Key ingredients:
- - People you spend time with (expand your environment, go to S.U.)
- - Work and home environment
- - News you watch
- - M.T.P.
+  - People you spend time with (expand your environment, go to S.U.)
+  - Work and home environment
+  - News you watch
+  - M.T.P.
 
 ## Questions
 - What do I want solved?
@@ -32,6 +32,6 @@ Yearly moonshot planning: Do in January
 - What do I want to do with my life?
 - What would I do if I was given a billion dollars and I couldn't spend it on myself?
 - How do I go 10x bigger, not 10%?
- - Forces you to think differently, think from a clean slate
- - Attack a problem even if you don't know how to solve it, figure it out as you go. Have the courage to try
+  - Forces you to think differently, think from a clean slate
+  - Attack a problem even if you don't know how to solve it, figure it out as you go. Have the courage to try
 - How do I thnk about it differently?
