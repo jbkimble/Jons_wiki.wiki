@@ -11,7 +11,10 @@
 
 ## Leverage
 [Words](https://github.com/jbkimble/Jons_wiki/wiki/Words)
+
 [Questions](https://github.com/jbkimble/Jons_wiki/wiki/Questions)
+
+[Networking](https://github.com/jbkimble/Jons_wiki/wiki/Networking)
 
 
 ## Software Engineering
