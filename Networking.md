@@ -28,3 +28,5 @@ Take as many opportunities you can to attend events, reach out for informational
 Reach out to those in your networks, but pay close attention to those in your 2nd or 3rd connection groups, especially when networking or searching for jobs.
  How is your profile? Are you maximizing your presentation to potential connections?
 Tap into formal networks: professional groups, alumni associations,
+
+# Questions To Ask Others
