@@ -1,8 +1,14 @@
 Agency
 
+devotion
+
+commitment
+
 congenial
 
 contrarian
+
+Leadership
 
 Leverage
 
@@ -10,11 +16,10 @@ tenacious
 
 indomitable
 
-devotion
-
 valorous 
 
-Leadership
+Viable_system_model
+
 
 ## 🤢 Blech Words 🤢
 
