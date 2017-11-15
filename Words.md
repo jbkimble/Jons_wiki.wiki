@@ -1,8 +1,10 @@
-Leverage
-
 Agency
 
+congenial
+
 contrarian
+
+Leverage
 
 tenacious
 
