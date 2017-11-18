@@ -8,13 +8,15 @@ congenial
 
 contrarian
 
+indomitable
+
 Leadership
 
 Leverage
 
-tenacious
+sacrifice
 
-indomitable
+tenacious
 
 valorous 
 
