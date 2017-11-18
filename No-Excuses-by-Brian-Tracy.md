@@ -1,8 +1,10 @@
 # Context
 1. Why am I reading this book?
+
 I am re-reading this book because applying the ideas in it impacted my life in an extremely positive way in the past.
 
 2. What do I hope to get out of it?
+
 I would like to compile the knowledge in it into a set of goals/principles/ideas that I can take action on over the next 12 months to radically improve my life, advance me towards my personal goals, and improve my self-discipline and quality of character.
 
 # Questions
