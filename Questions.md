@@ -2,3 +2,5 @@
 - I'm not sure I fully understand, could you explain more?  How exactly? Could you give me an example?
 - If I'm understanding this correctly then  ___(repeat it back to them)___
 - What is/was Joe Polishes approach to meet people and build lasting relationships?
+-  What limitations have you left unchallenged in your problem-solving approach?
+- Is this company the type of company that gets better as it gets bigger? (how big should the company be?)
