@@ -10,8 +10,21 @@ I would like to compile the knowledge in it into a set of goals/principles/ideas
 - What is necessary for success?
 - Is this consistent with my longterm goals?
 
+# Definitions
+- "Self-discipline: The habit, the regular practice of doing what you should do, when you should do it, whether you feel like it or not. The refusal to make excuses. (self-mastery, self-control, self-denial, delayed-gratification)  Trigger = whenever it is called for.  You can become an excellent person by practicing self-discipline whenever it is called for.  To develop this habit first make a firm decision about how you will behave in a particular area of activity.  Then refuse to allow exceptions unit the habit of self-discipline in that area is firmly established.  Each time you slip, you resolve once again to keep practicing self-discipline until it becomes easier for you to behave in a disciplined way than an undisciplined way.
+ 
+- Time-perspective: the amount of time an individual takes into consideration when determining his present actions.
+
+- Self-esteem: how much you like and value yourself
+
+- Self-respect, personal pride
+
+- Self-image:  How you see yourself, your mental model of yourself, generally and situationally.  Think and see yourself in a more and more positive way.
+
+
 # Quotes
-- "Self-discipline: The ability/habit of doing what you should do, when you should do it, whether you feel like it or not.
+- " You are unstoppable, like a force of nature. You will never make excuses for not making progress.  You will accomplish more in the next few months and years than most people accomplish in a lifetime."
+- "Everything is hard before it is easy."
 - "Short term gain, longterm pain."
 - "Positive longterm consequences of their behaviors."
 - "Losers make excuses, winners make progress."
