@@ -23,3 +23,6 @@
 
 ### Java
 
+
+### Books
+[No Excuses by Brian Tracy](https://github.com/jbkimble/Jons_wiki/wiki/Exception-Errors-in-Ruby)
