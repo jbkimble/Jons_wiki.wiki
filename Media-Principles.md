@@ -10,7 +10,6 @@ def critical_questions
       "Is this the VERY BEST source/way for me to learn this topic?" &&
       "Is there a faster and better way for me to learn and apply this topic?" &&
       "Am I bullshitting myself in anyway?
-
   => Is it the correct time to consume this information?
        "Can I apply it immediately?" || 
        "Is it a critical field that I must study for some time in advance?" &&
