@@ -30,6 +30,8 @@
 
 [Networking](https://github.com/jbkimble/Jons_wiki/wiki/Networking)
 
+[Tools](https://github.com/jbkimble/Jons_wiki/wiki/Tools)
+
 
 ## Software Engineering
 ### Ruby
