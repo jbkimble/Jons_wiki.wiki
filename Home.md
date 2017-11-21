@@ -5,6 +5,9 @@
 
 [2017](https://github.com/jbkimble/Jons_wiki/wiki/2017:-Year-In-Review) : [Nov](https://github.com/jbkimble/Jons_wiki/wiki/November-2017), [Dec](https://github.com/jbkimble/Jons_wiki/wiki/November-2017)
 
+## Principles
+[Media](https://github.com/jbkimble/Jons_wiki/wiki/Media-Principles)
+
 ## Mentors 
 [Dan Sullivan](https://github.com/jbkimble/Jons_wiki/wiki/Dan-Sullivan)
 
