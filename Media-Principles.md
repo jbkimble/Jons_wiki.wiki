@@ -16,6 +16,8 @@ if want[news]
 if want[reddit, porn, facebook, twitter, instagram, linkedin, news, etc]
   rescue_to[safety, exercise, socialize]
 
+
+
 def clear_specific_intent
   => M.T.P. related, written, idea of execution process, vision of responding to challenges
 
