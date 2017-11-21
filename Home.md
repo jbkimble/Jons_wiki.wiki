@@ -8,6 +8,12 @@
 ## Principles
 [Media](https://github.com/jbkimble/Jons_wiki/wiki/Media-Principles)
 
+[Food](https://github.com/jbkimble/Jons_wiki/wiki/Food-Principles)
+
+[Talking](https://github.com/jbkimble/Jons_wiki/wiki/Food-Principles)
+
+[Networking](https://github.com/jbkimble/Jons_wiki/wiki/Food-Principles)
+
 ## Mentors 
 [Dan Sullivan](https://github.com/jbkimble/Jons_wiki/wiki/Dan-Sullivan)
 
