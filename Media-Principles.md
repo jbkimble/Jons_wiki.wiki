@@ -17,5 +17,5 @@ if want[news]
   ask_people
 
 if want[reddit, porn, facebook, twitter, instagram, linkedin, news, etc]
-  rescue_to[safety, exercise, socialization]
+  rescue_to[safety, exercise, socialize]
 ```
