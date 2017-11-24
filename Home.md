@@ -7,7 +7,7 @@
 
 ## Principles
 
-(Budgeting)[https://github.com/jbkimble/Jons_wiki/wiki/Budgeting---Saving]
+[Budgeting](https://github.com/jbkimble/Jons_wiki/wiki/Budgeting---Saving)
 
 [Media](https://github.com/jbkimble/Jons_wiki/wiki/Media-Principles)
 
