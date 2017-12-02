@@ -51,5 +51,7 @@
 ## Business
 [General Notes](https://github.com/jbkimble/Jons_wiki/wiki/General-Business-Notes)
 
-## Books
+## Books / Courses
 [No Excuses by Brian Tracy](https://github.com/jbkimble/Jons_wiki/wiki/No-Excuses-by-Brian-Tracy)
+[Singularity University](https://github.com/jbkimble/Jons_wiki/wiki/Singularity-University)
+[Titan by Ron Chernow]()
