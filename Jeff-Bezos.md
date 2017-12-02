@@ -1,5 +1,7 @@
 ## Actions
 
+- Practice "Long-Term Orientation", and consistently turning that mindset into action (put it on on the calendar)
+
 ## Ideas / Principles
 
 - "What is Amazon?  It is an approach used in every single thing we do.  It is a few principles we use as we go about activities:
@@ -12,9 +14,6 @@
 - "Identify your 2-3 big ideas.  They should be incredibly easy to identify and stable in time (Will this still be true in 20 years?).  Then enforce great execution against these big ideas, keep putting energy into these things and spin up those flywheels and they will still be paying dividends to you 10 years later."
 
 - "Amazon has been one foot in front of the other; you proceed adaptively, step-by-step, you have a success and you double down on that success & you figure out what else you can do, what customers want."
-
-## Actions
-
 
 ## Questions
 
