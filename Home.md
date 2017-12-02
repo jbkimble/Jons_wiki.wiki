@@ -1,5 +1,9 @@
 # Welcome To My Wiki
 
+## Focus Sheet
+
+[Focus Sheet]()
+
 ## GST Log
 [2018](https://github.com/jbkimble/Jons_wiki/wiki/2018:-Year-In-Review) : [Jan](https://github.com/jbkimble/Jons_wiki/wiki/January-2018), [Feb](https://github.com/jbkimble/Jons_wiki/wiki/January-2018), [Mar](https://github.com/jbkimble/Jons_wiki/wiki/January-2018),
 
@@ -19,6 +23,8 @@
 
 ## Mentors 
 [Dan Sullivan](https://github.com/jbkimble/Jons_wiki/wiki/Dan-Sullivan)
+
+[Jeff Bezos](https://github.com/jbkimble/Jons_wiki/wiki/Jeff-Bezos)
 
 [Masayoshi Son](https://github.com/jbkimble/Jons_wiki/wiki/Masayoshi-Son)
 
