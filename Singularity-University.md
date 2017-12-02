@@ -48,3 +48,4 @@ Metrics That Matter: Which metrics tell you you are going in the right direction
   - Assume nobel intent. Mindset.
 
 # Actions
+- State the problem
