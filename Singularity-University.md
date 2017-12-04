@@ -2,6 +2,12 @@ Intent: Get tips, strategies, practices, and actionable ideas I can leverage for
 
 # Actions
 - State the problem
+- Quality instead of quantity of decisions is key
+- Ask for help, offer help
+- Score Card: have an objective for the year and monthyl score yourself in 8 areas (quality of life)
+- Generate ideas and experiment
+- Growing the new and exciting
+
 
 # Questions
 - What specific actions will I take as a result of this module? (investments to make, experiments to try, tech to investigate, team members to hire, companies to start, assets to sell)
@@ -9,6 +15,9 @@ Intent: Get tips, strategies, practices, and actionable ideas I can leverage for
 -  What is going to disrupt me / this industry?  How do I think about how to incorporate that into my company in new ways?
 - What are the new business models?
 - Ambidextrous Leadership:  What are the skillsets I have to combine to operate in exponential times?
+- How do I formulate a good strategic plan?  How do I hold myself accountable?
+- What can we do to increase quality?
+
 
 # Mindsets
 - VC Mindset:  Place a lot of bets and be ready when change shows up. Listening closely for early signal emerging.
@@ -54,3 +63,18 @@ Metrics That Matter: Which metrics tell you you are going in the right direction
   - Proactive problem management (go to the source, directly to the source) Go to the person first.
   - Assume noble intent. Mindset.
 - How do you get people excited to grab power and go for it?
+
+# Peronal
+- How do I recharge and renew?
+  - Sleep, healthy expectations, firm decision
+-What helps you perfom at your best?
+- Yin & Yang: Yin you go out an conquer, yang you go in and recharge
+- What are my challenges?
+- Declare an end of the day then have a 30 minute ritual
+- Take micro steps and start with gratitude
+
+# Info
+- arriana huffington: ah@thriveglobal.com
+
+
+
