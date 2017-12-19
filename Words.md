@@ -1,5 +1,7 @@
 Agency
 
+Aplomb: self-confidence or assurance, especially when in a demanding situation.
+
 devotion
 
 commitment
