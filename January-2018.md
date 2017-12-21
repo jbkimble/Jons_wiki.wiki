@@ -1,5 +1,0 @@
-# Self Discipline
-
-# Goals
-
-# Lessons
