@@ -5,7 +5,7 @@
 [Focus Sheet]()
 
 ## GST Log
-[2018](https://github.com/jbkimble/Jons_wiki/wiki/2018:-Year-In-Review) : [Jan](https://github.com/jbkimble/Jons_wiki/wiki/January-2018), [Feb](https://github.com/jbkimble/Jons_wiki/wiki/January-2018), [Mar](https://github.com/jbkimble/Jons_wiki/wiki/January-2018),
+[2018](https://github.com/jbkimble/Jons_wiki/wiki/2018:-Year-In-Review) : [Quarter 1](https://github.com/jbkimble/Jons_wiki/wiki/Quarter-1), [Feb](https://github.com/jbkimble/Jons_wiki/wiki/January-2018), [Mar](https://github.com/jbkimble/Jons_wiki/wiki/January-2018),
 
 [2017](https://github.com/jbkimble/Jons_wiki/wiki/2017:-Year-In-Review) : [Nov](https://github.com/jbkimble/Jons_wiki/wiki/November-2017), [Dec](https://github.com/jbkimble/Jons_wiki/wiki/November-2017).
 
