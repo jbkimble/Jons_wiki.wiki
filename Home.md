@@ -33,6 +33,8 @@
 [Tony Robbins](https://github.com/jbkimble/Jons_wiki/wiki/Tony-Robbins)
 
 ## Leverage
+[Goals](https://github.com/jbkimble/Jons_wiki/wiki/Goals)
+
 [Words](https://github.com/jbkimble/Jons_wiki/wiki/Words)
 
 [Questions](https://github.com/jbkimble/Jons_wiki/wiki/Questions)
@@ -40,6 +42,14 @@
 [Networking](https://github.com/jbkimble/Jons_wiki/wiki/Networking)
 
 [Tools](https://github.com/jbkimble/Jons_wiki/wiki/Tools)
+
+[Values](https://github.com/jbkimble/Jons_wiki/wiki/Values)
+
+[Habits/Rituals](https://github.com/jbkimble/Jons_wiki/wiki/Habits)
+
+[Experiments](https://github.com/jbkimble/Jons_wiki/wiki/Experiments)
+
+
 
 
 ## Software Engineering
