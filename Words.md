@@ -8,13 +8,23 @@ commitment
 
 congenial
 
+Conscientious
+
 contrarian
 
+Control
+
 indomitable
+
+Kokoro
 
 Leadership
 
 Leverage
+
+Natsukashii
+
+Norms
 
 sacrifice
 
