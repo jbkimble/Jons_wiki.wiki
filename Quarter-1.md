@@ -19,10 +19,15 @@
 - 5x5 Eating (courses, process, portion)
 - Weekly Meal Prep
 - Weekly Budgeting (x10 Years Philosophy)
+- Evening Refresh Ritual (box down into kneeling pray position and take 3 deeps breaths, stand up into a new moment with all my struggles, stresses, worries, and tension released) 
 
 ### Goals:
 - Read 3 Books on Self-Discipline and integrate all HIGH-VALUE advice into my life
 - Develop Positive Stress Response
+
+### To Do:
+- Create empowering memories doc
+- Things that motivate me
 
 ### Lessons:
 
