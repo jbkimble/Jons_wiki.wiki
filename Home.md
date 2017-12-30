@@ -8,7 +8,7 @@
 [2017](https://github.com/jbkimble/Jons_wiki/wiki/2017:-Year-In-Review) : [Nov](https://github.com/jbkimble/Jons_wiki/wiki/November-2017), [Dec](https://github.com/jbkimble/Jons_wiki/wiki/November-2017).
 
 ## Principles
-[Accelerated Learning](https://github.com/jbkimble/Jons_wiki/wiki/Budgeting---Saving)
+[Accelerated Learning](https://github.com/jbkimble/Jons_wiki/wiki/Accelerated-Learning)
 
 [Budgeting](https://github.com/jbkimble/Jons_wiki/wiki/Budgeting---Saving)
 
@@ -32,11 +32,15 @@
 [Tony Robbins](https://github.com/jbkimble/Jons_wiki/wiki/Tony-Robbins)
 
 ## Leverage
+[Beliefs](https://github.com/jbkimble/Jons_wiki/wiki/Beliefs)
+
 [Goals](https://github.com/jbkimble/Jons_wiki/wiki/Goals)
 
 [Words](https://github.com/jbkimble/Jons_wiki/wiki/Words)
 
 [Questions](https://github.com/jbkimble/Jons_wiki/wiki/Questions)
+
+[Mental Models](https://github.com/jbkimble/Jons_wiki/wiki/Mental Models)
 
 [Networking](https://github.com/jbkimble/Jons_wiki/wiki/Networking)
 
@@ -47,8 +51,6 @@
 [Habits/Rituals](https://github.com/jbkimble/Jons_wiki/wiki/Habits)
 
 [Experiments](https://github.com/jbkimble/Jons_wiki/wiki/Experiments)
-
-
 
 
 ## Software Engineering
