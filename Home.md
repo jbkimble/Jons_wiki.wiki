@@ -8,6 +8,7 @@
 [2017](https://github.com/jbkimble/Jons_wiki/wiki/2017:-Year-In-Review) : [Nov](https://github.com/jbkimble/Jons_wiki/wiki/November-2017), [Dec](https://github.com/jbkimble/Jons_wiki/wiki/November-2017).
 
 ## Principles
+[Accelerated Learning](https://github.com/jbkimble/Jons_wiki/wiki/Budgeting---Saving)
 
 [Budgeting](https://github.com/jbkimble/Jons_wiki/wiki/Budgeting---Saving)
 
