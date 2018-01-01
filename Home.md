@@ -40,7 +40,7 @@
 
 [Questions](https://github.com/jbkimble/Jons_wiki/wiki/Questions)
 
-[Mental Models](https://github.com/jbkimble/Jons_wiki/wiki/Mental Models)
+[Mental Models](https://github.com/jbkimble/Jons_wiki/wiki/Mental-Models)
 
 [Networking](https://github.com/jbkimble/Jons_wiki/wiki/Networking)
 
